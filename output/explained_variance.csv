@@ -1,0 +1,3 @@
+dataset,tracks,audio_features_r2,genre_r2,release_year_r2,audio_plus_genre_r2
+All tracks,28352,0.058,0.03,0.002,0.079
+Excluding popularity = 0,25736,0.046,0.029,0.0,0.066

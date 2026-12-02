@@ -1,0 +1,11 @@
+,correlation_with_popularity
+duration_min,-0.14
+instrumentalness,-0.125
+energy,-0.104
+liveness,-0.053
+tempo,0.004
+speechiness,0.005
+valence,0.023
+loudness,0.037
+danceability,0.047
+acousticness,0.092
